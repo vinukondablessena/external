@@ -1,0 +1,7 @@
+echo "# external" >> README.md
+git init
+git add README.md
+git commit -m "commiting code"
+git branch -M main
+git remote add origin https://github.com/vinukondablessena/external.git
+git push -u origin main
